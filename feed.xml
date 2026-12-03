@@ -13,7 +13,7 @@
       <title>ntflc's blog</title>
       <link>https://ntflc.com/</link>
     </image>
-    <atom:link href="https://ntflc.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://ntflc.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>2026 北美之旅</title>
       <link>https://ntflc.com/2026/09/07/2026-North-America-Trip/</link>
