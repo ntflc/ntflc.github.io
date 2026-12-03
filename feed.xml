@@ -6,7 +6,7 @@
     <description>Software Development Engineer in Test</description>
     <language>en</language>
     <copyright>All rights reserved 2026, ntflc</copyright>
-    <lastBuildDate>Thu, 10 Sep 2026 15:14:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:05:56 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://ntflc.com/images/favicon-medium.png</url>
@@ -14,6 +14,21 @@
       <link>https://ntflc.com/</link>
     </image>
     <atom:link href="https://ntflc.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026 日本东京之旅</title>
+      <link>https://ntflc.com/2026/12/03/2026-Japan-Trip/</link>
+      <description>
+        <![CDATA[<p>2026 年的最后一趟旅行，是 11 月的日本东京之旅。</p>
+<p>和去年一样，趁着十月底回国远程办公两周，回程从上海飞日本玩几天，再从日本飞回新加坡。本来想去福冈，但是机票不便宜，想着上次去东京已经是 7 年前，便决定再访东京。正好赶上 Deepavali 放假，只请了 3 天假就凑出 6 天行程。</p>
+<p>考虑到东京、横滨的大部分景点都去过了，这次就想纯逛。但就算掐头去尾，只在东京市区纯逛多少有些无聊，便准备再去周边玩玩。最终决定去川越和镰仓，前者是以前看台湾 YouTuber 的旅游视频时收藏的目的地，后者则是因为太知名了。</p>]]>
+      </description>
+      <author>ntflc</author>
+      <category domain="https://ntflc.com/categories/Trip/">Trip</category>
+      <category domain="https://ntflc.com/tags/Trip/">Trip</category>
+      <category domain="https://ntflc.com/tags/Japan/">Japan</category>
+      <category domain="https://ntflc.com/tags/Tokyo/">Tokyo</category>
+      <pubDate>Thu, 03 Dec 2026 12:29:12 GMT</pubDate>
+    </item>
     <item>
       <title>2026 北美之旅</title>
       <link>https://ntflc.com/2026/09/07/2026-North-America-Trip/</link>
@@ -254,17 +269,6 @@
       <category domain="https://ntflc.com/tags/API/">API</category>
       <category domain="https://ntflc.com/tags/Automation/">Automation</category>
       <pubDate>Sat, 16 Mar 2019 13:05:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>2018：平淡</title>
-      <link>https://ntflc.com/2019/01/01/2018-Review/</link>
-      <description>
-        <![CDATA[<p>这是年度回顾补全计划的第四篇，也是最后一篇。考虑到 2018 到 2021 年都没有写回顾博客，但微博或朋友圈多多少少分享过一些，便想着基于这些内容扩充下。本篇回顾写于 2024 年 1 月，由于 18 年没有在微博或朋友圈发过回顾，距今也有些年日了，因此只能根据当年发过的微博、朋友圈和拍过的照片回忆些片段。总体来说，想到 18 年，总体就是平淡，没有太多波澜。</p>]]>
-      </description>
-      <author>ntflc</author>
-      <category domain="https://ntflc.com/categories/Essay/">Essay</category>
-      <category domain="https://ntflc.com/tags/Essay/">Essay</category>
-      <pubDate>Tue, 01 Jan 2019 02:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
